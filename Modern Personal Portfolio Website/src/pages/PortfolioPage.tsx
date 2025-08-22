@@ -18,7 +18,7 @@ const projects = [
 		githubUrl: '', // No GitHub repo for this deployed project
 		liveUrl: 'https://iamkimball.com/',
 		featured: true,
-		image: '/DeltaChiWebsite.png',
+		image: '/src/assets/DeltaChiWebsite.png',
 		imageAlt: 'Delta Chi alumni platform showing member dashboard and engagement features',
 	},
 	{
@@ -33,7 +33,7 @@ const projects = [
 		githubUrl: 'https://github.com/ApurboBarua17/RAG_chatbot',
 		liveUrl: '#',
 		featured: true,
-		image: '/ragChatbot.png',
+		image: '/src/assets/ragChatbot.png',
 		imageAlt: 'RAG Chatbot interface showing document processing',
 	},
 	{
@@ -47,7 +47,7 @@ const projects = [
 		category: 'Web Development',
 		githubUrl: 'https://github.com/ApurboBarua17/Website_status_checker',
 		liveUrl: '#',
-		image: '/websiteChecker.png',
+		image: '/src/assets/websiteChecker.png',
 		imageAlt: 'Website status dashboard with uptime metrics',
 	},
 	{
@@ -62,7 +62,7 @@ const projects = [
 		githubUrl: 'https://github.com/ApurboBarua17/Sort_visualizer',
 		liveUrl: 'https://algovizualization.vercel.app/',
 		featured: true,
-		image: '/algovizSortingAlgo.png',
+		image: '/src/assets/algovizSortingAlgo.png',
 		imageAlt: 'Sorting algorithm visualization with animated bars',
 	},
 	{
@@ -76,7 +76,7 @@ const projects = [
 		category: 'Full-Stack',
 		githubUrl: 'https://github.com/apurbo-barua/recipe-hub', // You can update this later
 		liveUrl: '#',
-		image: '/recipeSharing HUb.png',
+		image: '/src/assets/recipeSharing HUb.png',
 		imageAlt: 'RecipeHub social platform showing recipe sharing interface',
 	},
 	{
@@ -91,7 +91,7 @@ const projects = [
 		githubUrl: 'https://github.com/ApurboBarua17/Socioeconomic-Impact-on-Arrest-Patterns-A-Machine_Learning_Analysis',
 		liveUrl: '#',
 		featured: true,
-		image: '/socioeconimic_project.png',
+		image: '/src/assets/socioeconimic_project.png',
 		imageAlt: 'Data visualization charts showing socioeconomic patterns',
 	},
 	{
@@ -105,7 +105,7 @@ const projects = [
 		category: 'Social Impact',
 		githubUrl: 'https://github.com/ApurboBarua17/food-rescue-campus-connect-85d23610',
 		liveUrl: '#',
-		image: '/campus-food.png',
+		image: '/src/assets/campus-food.png',
 		imageAlt: 'Food rescue platform showing donation matching interface',
 	},
 	{
@@ -120,7 +120,7 @@ const projects = [
 		githubUrl: 'https://github.com/ApurboBarua17/2040',
 		liveUrl: '#',
 		featured: true,
-		image: '/2048.png',
+		image: '/src/assets/2048.png',
 		imageAlt: '2048 game interface showing numbered tiles and game grid',
 	},
 	{
@@ -135,7 +135,7 @@ const projects = [
 		githubUrl: 'https://github.com/ApurboBarua17/Pomodoro_timer_react',
 		liveUrl: '#',
 		featured: true,
-		image: '/pixel-pomodoro.png',
+		image: '/src/assets/pixel-pomodoro.png',
 		imageAlt: 'Pomodoro timer interface with retro pixel art design and audio controls',
 	},
 	{
@@ -150,11 +150,26 @@ const projects = [
 		githubUrl: 'https://github.com/ApurboBarua17/digi_whiteboard',
 		liveUrl: '#',
 		featured: true,
-		image: '/digiWhiteboard.png',
+		image: '/src/assets/digiWhiteboard.png',
 		imageAlt: 'Digital whiteboard interface showing drawing tools and canvas with theme toggle',
 	},
 	{
 		id: 10,
+		title: 'BookVlog - Book Review Website',
+		description:
+			'Community-driven book review platform with user authentication, themed backgrounds, and social sharing features for book enthusiasts.',
+		longDescription:
+			'A comprehensive book review and community platform called "BookVlog" that allows users to share book reviews and stories. Built with vanilla JavaScript for the frontend and Node.js for the backend, featuring user registration and authentication, post creation with review and story categories, dynamic theme switching with multiple gradient backgrounds, real-time post loading and display, and JSON-based data persistence. The platform demonstrates full-stack web development skills including asynchronous programming, file I/O operations, HTTP server creation, and responsive design. Perfect for book enthusiasts to connect and share their reading experiences.',
+		tech: ['Node.js', 'JavaScript', 'HTML5', 'CSS3', 'JSON', 'HTTP Server', 'Asynchronous Programming', 'File I/O'],
+		category: 'Full-Stack',
+		githubUrl: 'https://github.com/ApurboBarua17/Book_review_website',
+		liveUrl: '#',
+		featured: true,
+		image: '/Book_review.png',
+		imageAlt: 'BookVlog platform showing book review interface with community posts and theme selection',
+	},
+	{
+		id: 11,
 		title: 'Huffman Encoding Messenger',
 		description:
 			'Advanced messaging application with Huffman compression algorithm, featuring JavaFX GUI, real-time encoding/decoding, and Observer pattern implementation.',
@@ -165,7 +180,7 @@ const projects = [
 		githubUrl: 'https://github.com/ApurboBarua17/Huffman_encoding',
 		liveUrl: '#',
 		featured: true,
-		image: '/HuffmanEncodig.png',
+		image: '/src/assets/HuffmanEncodig.png',
 		imageAlt: 'Huffman encoding messenger interface showing compression algorithm in action',
 	},
 ];
